@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+:root {
+  --laranja-claro: #ff7a29;
+  --laranja-escuro: #d95b00;
+  --cinza-claro: #f5f5f7;
+  --cinza-medio: #999999;
+  --preto: #1a1a1a;
+  --branco: #ffffff;
+  --alto-contraste-fundo: #000000;
+  --alto-contraste-texto: #ffffff;
+  --alto-contraste-link: #ffd700;
+}
+
+* {
+  transition: all 0.3s ease;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  color: var(--preto);
+  background-color: var(--cinza-claro);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+header {
+  background: var(--branco);
+  box-shadow: 0 2px 10px rgb(0 0 0 / 0.1);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-link {
+  color: var(--laranja-escuro);
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  background: var(--laranja-claro);
+  color: var(--branco);
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgb(255 122 41 / 0.5);
+}
+
+.inicio-fundo {
+  background-image: url('img/4965007.jpg');
+  background-size: cover;
+  background-position: center right;
+  border-radius: 80px;
+  width: 100%;
+  height: 606px;
+  padding: 3rem 4rem;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgb(255 122 41 / 0.3);
+}
+
+.img-inicio {
+  position: absolute;
+  right: 2rem;
+  top: 18rem;
+  width: 45rem;
+  height: auto;
+  border-radius: 20px;
+  filter: drop-shadow(0 10px 10px rgb(0 0 0 / 0.15));
+  transition: transform 0.3s ease;
+}
+
+.img-inicio:hover {
+  transform: scale(1.05);
+}
+
+.esquerda-conteudo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  max-width: 600px;
+}
+
+.botao-inicio {
+  background: linear-gradient(135deg, var(--laranja-claro), var(--laranja-escuro));
+  border-radius: 30px;
+  border: none;
+  width: 14em;
+  height: 3.5em;
+  font-weight: 700;
+  color: var(--branco);
+  box-shadow: 0 6px 12px rgb(255 122 41 / 0.6);
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.botao-inicio:hover,
+.botao-inicio:focus {
+  background: linear-gradient(135deg, var(--laranja-escuro), var(--laranja-claro));
+  box-shadow: 0 8px 20px rgb(255 122 41 / 0.8);
+  outline: none;
+}
+
+.display-4 {
+  text-shadow: -5px 5px var(--laranja-claro);
+  font-weight: 800;
+  font-size: 3.5rem;
+}
+
+#tropicalia {
+  position: relative;
+  padding-top: 5rem;
+  margin: 3rem 0;
+  background:
+    url('img/flor.png') top right no-repeat,
+    url('img/flor-esquerda.png') bottom left no-repeat;
+  background-size: 180px 180px;
+}
+
+#tropicalia .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+h2 {
+  font-family: 'Lemon', serif;
+  font-size: 2.8em;
+  color: var(--laranja-claro);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+#tropicalia p {
+  font-size: 1.1rem;
+  color: var(--preto);
+  max-width: 480px;
+  line-height: 1.5;
+  font-weight: 500;
+  padding: 0 0.5rem;
+}
+
+#galeria {
+  background-color: var(--cinza-claro);
+  padding-bottom: 3rem;
+}
+
+.fundo-galeria {
+  background: url('img/flor-bottom-direita.png') bottom right no-repeat;
+  background-size: 180px 180px;
+  padding: 2rem 0 5rem 0;
+}
+
+#galeria img {
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgb(255 122 41 / 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#galeria img:hover,
+#galeria img:focus {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgb(255 122 41 / 0.5);
+  outline: none;
+}
+
+#contato {
+  background-image: url('img/4965007.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 4rem 0;
+}
+
+.formulario {
+  background-color: var(--branco);
+  padding: 3rem 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgb(0 0 0 / 0.1);
+  font-weight: 600;
+}
+
+.formulario button {
+  background: linear-gradient(135deg, var(--laranja-claro), var(--laranja-escuro));
+  border: none;
+  font-weight: 700;
+  color: var(--branco);
+  padding: 1rem 0;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.formulario button:hover,
+.formulario button:focus {
+  background: linear-gradient(135deg, var(--laranja-escuro), var(--laranja-claro));
+  outline: none;
+}
+
+.form-control {
+  background-color: #fff;
+  border: 2px solid var(--laranja-claro);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  font-weight: 500;
+  color: var(--preto);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: var(--laranja-escuro);
+  box-shadow: 0 0 8px rgb(255 122 41 / 0.7);
+  outline: none;
+}
+
+.menu-acessibilidade {
+  position: fixed;
+  top: 2rem;
+  right: 20px;
+  z-index: 1100;
+}
+
+.rotacao-botao {
+  transform: rotate(-90deg);
+  transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.opcoes-acessibilidade button {
+  margin-bottom: 0;
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  border: none;
+  font-weight: 700;
+  background-color: var(--laranja-claro);
+  color: var(--branco);
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgb(255 122 41 / 0.4);
+  transition: background-color 0.3s ease;
+}
+
+.opcoes-acessibilidade button:hover,
+.opcoes-acessibilidade button:focus {
+  background-color: var(--laranja-escuro);
+  outline: none;
+}
+
+.apresenta-lista {
+  display: none;
+}
+
+.alto-contraste {
+  background-color: var(--alto-contraste-fundo);
+  color: var(--alto-contraste-texto);
+}
+
+.alto-contraste header,
+.alto-contraste footer,
+.alto-contraste .formulario {
+  background-color: var(--alto-contraste-fundo);
+  color: var(--alto-contraste-texto);
+}
+
+.alto-contraste .nav-link {
+  color: var(--alto-contraste-link);
+}
+
+.alto-contraste .botao-inicio,
+.alto-contraste .formulario button,
+.alto-contraste .btn-primary {
+  background-color: var(--alto-contraste-link);
+  color: var(--alto-contraste-fundo);
+}
+
+.alto-contraste #tropicalia {
+  background: none;
+}
+
+.alto-contraste #galeria {
+  background-color: var(--alto-contraste-fundo);
+}
+
+.alto-contraste .fundo-galeria {
+  background: none;
+}
